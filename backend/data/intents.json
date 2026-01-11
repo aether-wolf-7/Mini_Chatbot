@@ -1,0 +1,89 @@
+{
+  "intents": [
+    {
+      "id": "greeting",
+      "name": "Greeting",
+      "keywords": ["hello", "hi", "hey", "greetings", "good morning", "good afternoon", "good evening"],
+      "response": "Hello! Welcome to our chatbot. I'm here to help answer your questions. You can ask me about our services, hours, products, and more!"
+    },
+    {
+      "id": "goodbye",
+      "name": "Goodbye",
+      "keywords": ["bye", "goodbye", "see you", "farewell", "take care", "later"],
+      "response": "Thank you for chatting with me! Have a great day and feel free to come back anytime you have questions. Goodbye!"
+    },
+    {
+      "id": "hours",
+      "name": "Business Hours",
+      "keywords": ["hours", "open", "close", "when open", "operating hours", "business hours", "schedule", "time"],
+      "response": "We are open Monday through Friday from 9:00 AM to 6:00 PM, and Saturday from 10:00 AM to 4:00 PM. We're closed on Sundays and major holidays."
+    },
+    {
+      "id": "location",
+      "name": "Location",
+      "keywords": ["location", "where", "address", "directions", "find you", "situated"],
+      "response": "We're located at 123 Main Street, Suite 100, in downtown. We're easily accessible by public transportation and have parking available nearby."
+    },
+    {
+      "id": "services",
+      "name": "Services",
+      "keywords": ["services", "what do you do", "what do you offer", "help with", "provide"],
+      "response": "We offer a wide range of services including consulting, technical support, product sales, and custom solutions. Would you like to know more about any specific service?"
+    },
+    {
+      "id": "pricing",
+      "name": "Pricing",
+      "keywords": ["price", "cost", "pricing", "how much", "fees", "rates", "charges", "payment"],
+      "response": "Our pricing varies depending on the service or product you're interested in. For detailed pricing information, please contact our sales team at sales@example.com or call us at (555) 123-4567."
+    },
+    {
+      "id": "contact",
+      "name": "Contact Information",
+      "keywords": ["contact", "email", "phone", "call", "reach", "get in touch"],
+      "response": "You can reach us by phone at (555) 123-4567, by email at info@example.com, or through our website contact form. We typically respond within 24 hours during business days."
+    },
+    {
+      "id": "products",
+      "name": "Products",
+      "keywords": ["products", "items", "catalog", "what sell", "merchandise", "inventory"],
+      "response": "We offer a variety of high-quality products including software solutions, hardware equipment, and accessories. Visit our products page or contact us for a complete catalog."
+    },
+    {
+      "id": "support",
+      "name": "Technical Support",
+      "keywords": ["support", "help", "issue", "problem", "not working", "broken", "fix", "troubleshoot", "technical"],
+      "response": "For technical support, you can reach our support team at support@example.com or call (555) 123-4568. For urgent issues, we offer 24/7 emergency support for premium customers."
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping",
+      "keywords": ["shipping", "delivery", "ship", "deliver", "how long", "tracking", "freight"],
+      "response": "We offer standard shipping (5-7 business days) and express shipping (2-3 business days). All orders come with tracking information. Free shipping is available for orders over $100."
+    },
+    {
+      "id": "returns",
+      "name": "Returns and Refunds",
+      "keywords": ["return", "refund", "exchange", "money back", "warranty", "guarantee"],
+      "response": "We offer a 30-day return policy for most products. Items must be in original condition. Refunds are processed within 5-7 business days. Please contact our customer service for return authorization."
+    },
+    {
+      "id": "about",
+      "name": "About Us",
+      "keywords": ["about", "who are you", "company", "history", "mission", "information"],
+      "response": "We're a technology company founded in 2015, dedicated to providing innovative solutions to our customers. Our mission is to deliver quality products and exceptional service. We serve over 10,000 customers worldwide."
+    },
+    {
+      "id": "careers",
+      "name": "Careers",
+      "keywords": ["job", "career", "hiring", "work", "employment", "position", "openings", "apply"],
+      "response": "Thank you for your interest in joining our team! Please visit our careers page at www.example.com/careers to see current openings. You can also send your resume to hr@example.com."
+    },
+    {
+      "id": "thank_you",
+      "name": "Thank You",
+      "keywords": ["thank", "thanks", "appreciate", "grateful"],
+      "response": "You're very welcome! I'm happy to help. Is there anything else you'd like to know?"
+    }
+  ]
+}
+
